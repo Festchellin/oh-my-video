@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 230 23% 6%;
+    --foreground: 210 40% 98%;
+    --card: 230 20% 8%;
+    --card-foreground: 210 40% 98%;
+    --popover: 230 20% 8%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 230 20% 12%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 230 15% 15%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 263 70% 65%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 230 20% 15%;
+    --input: 230 20% 15%;
+    --ring: 217 91% 60%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* 科技感卡片效果 */
+.tech-card {
+  @apply bg-card border border-border rounded-xl p-4;
+  @apply hover:border-primary/30 hover:shadow-[0_0_20px_rgba(59,130,246,0.15)];
+  @apply transition-all duration-300;
+}
+
+/* 渐变按钮 */
+.btn-gradient {
+  @apply bg-gradient-to-r from-primary to-accent;
+  @apply hover:from-blue-400 hover:to-purple-400;
+  @apply shadow-[0_0_20px_rgba(59,130,246,0.15)];
+  @apply transition-all duration-300;
+}

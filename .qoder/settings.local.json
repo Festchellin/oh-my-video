@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(cd /home/festchellin/Workspace/oh-my-video/backend && go build ./...)",
+      "Bash(cd /home/festchellin/Workspace/oh-my-video/frontend && npm run build 2>&1 | tail -20)"
+    ]
+  }
+}

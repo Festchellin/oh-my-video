@@ -1,0 +1,36 @@
+# 依赖
+node_modules/
+vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 构建产物
+dist/
+backend/embed/dist/*
+!backend/embed/dist/.gitkeep
+
+# 数据
+data/
+temp/
+*.db
+*.sqlite
+
+# 日志
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 配置
+backend/config/config.yaml
